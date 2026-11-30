@@ -1,27 +1,7 @@
 export const products = [
   {
-    slug: "white-roasted-tamarind-seeds",
-    tag: "PRODUCT 01",
-    type: "MACHINE ROASTED",
-    name: "White Roasted Tamarind Seeds",
-    enquiryOption: "White roasted tamarind seeds",
-    cardTheme: "roasted",
-    image: "/images/roasted-seeds.jpeg",
-    shortDescription:
-      "White roasted tamarind seeds processed using roasting machinery at our factory.",
-    fullDescription:
-      "Processed in our Punganur facility using dedicated roasting machinery, our white roasted tamarind seeds are prepared for consistent commercial and industrial supply.",
-    enquiryCta: "Enquire about roasted seeds",
-    highlights: [
-      "Machine-roasted in our Punganur processing unit",
-      "Prepared for commercial and bulk buyers",
-      "Consistent batch handling and dispatch",
-      "Available for 1,000 kg, 2,000 kg, and custom bulk orders"
-    ]
-  },
-  {
     slug: "raw-tamarind-seeds",
-    tag: "PRODUCT 02",
+    tag: "PRODUCT 01",
     type: "UNROASTED",
     name: "Raw Tamarind Seeds",
     enquiryOption: "Raw tamarind seeds",
@@ -37,6 +17,26 @@ export const products = [
       "Suitable for processing, trading, and industrial use",
       "Direct supply from Punganur, Andhra Pradesh",
       "Bulk quantities available on enquiry"
+    ]
+  },
+  {
+    slug: "white-roasted-tamarind-seeds",
+    tag: "PRODUCT 02",
+    type: "MACHINE ROASTED",
+    name: "White Roasted Tamarind Seeds",
+    enquiryOption: "White roasted tamarind seeds",
+    cardTheme: "roasted",
+    image: "/images/roasted-seeds.jpeg",
+    shortDescription:
+      "White roasted tamarind seeds processed using roasting machinery at our factory.",
+    fullDescription:
+      "Processed in our Punganur facility using dedicated roasting machinery, our white roasted tamarind seeds are prepared for consistent commercial and industrial supply.",
+    enquiryCta: "Enquire about roasted seeds",
+    highlights: [
+      "Machine-roasted in our Punganur processing unit",
+      "Prepared for commercial and bulk buyers",
+      "Consistent batch handling and dispatch",
+      "Available for 1,000 kg, 2,000 kg, and custom bulk orders"
     ]
   }
 ];

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SP MILLS customer account — sign in or create an account." />
+  <title>SP MILLS | Customer Login</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="auth.css" />
+</head>
+<body class="auth-body">
+
+  <div class="auth-shell">
+    <a class="brand brand-light auth-brand" href="index.html" aria-label="SP MILLS home">
+      <span class="brand-mark">SP</span>
+      <span class="brand-name">SP <b>MILLS</b><small>TAMARIND SEED PROCESSING &amp; SUPPLY</small></span>
+    </a>
+
+    <div class="auth-card">
+      <div class="section-kicker auth-kicker">CUSTOMER ACCOUNT</div>
+      <h1 class="auth-title">Welcome to <em>SP MILLS</em></h1>
+      <p class="auth-sub">Sign in to manage your enquiries, or create an account to get started.</p>
+
+      <!-- LOGIN -->
+      <div id="loginBox">
+        <form id="loginForm" class="auth-form" novalidate>
+          <label class="auth-field">
+            <span>Email address</span>
+            <input type="email" id="loginEmail" placeholder="you@example.com" autocomplete="email" required>
+          </label>
+          <label class="auth-field">
+            <span>Password</span>
+            <input type="password" id="loginPassword" placeholder="Your password" autocomplete="current-password" required>
+          </label>
+          <button type="submit" class="button button-gold auth-submit" id="loginSubmit">Sign in <span>→</span></button>
+        </form>
+        <p class="auth-switch">New customer? <a href="#" id="showSignup">Create an account</a></p>
+      </div>
+
+      <!-- SIGNUP -->
+      <div id="signupBox" class="hidden">
+        <form id="signupForm" class="auth-form" novalidate>
+          <label class="auth-field">
+            <span>Full name</span>
+            <input type="text" id="customerName" placeholder="Your full name" autocomplete="name" required>
+          </label>
+          <label class="auth-field">
+            <span>Email address</span>
+            <input type="email" id="signupEmail" placeholder="you@example.com" autocomplete="email" required>
+          </label>
+          <label class="auth-field">
+            <span>Password</span>
+            <input type="password" id="signupPassword" placeholder="Minimum 6 characters" autocomplete="new-password" minlength="6" required>
+          </label>
+          <label class="auth-field">
+            <span>Confirm password</span>
+            <input type="password" id="signupPasswordConfirm" placeholder="Repeat your password" autocomplete="new-password" minlength="6" required>
+          </label>
+          <button type="submit" class="button button-gold auth-submit" id="signupSubmit">Create account <span>→</span></button>
+        </form>
+        <p class="auth-switch">Already have an account? <a href="#" id="showLogin">Sign in</a></p>
+      </div>
+
+      <p id="message" class="auth-message" role="alert"></p>
+      <a class="auth-back" href="index.html">← Back to website</a>
+    </div>
+  </div>
+
+  <script type="module" src="auth.js"></script>
+</body>
+</html>

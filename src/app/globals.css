@@ -50,11 +50,12 @@ a { color: inherit; text-decoration: none; }
   display: grid;
   place-items: center;
   color: var(--gold);
-  font: 700 17px var(--font-serif);
+  font: 700 14px var(--font-serif);
+  flex-shrink: 0;
 }
 .brand-name {
-  font: 700 20px var(--font-serif);
-  letter-spacing: 2.5px;
+  font: 700 16px var(--font-serif);
+  letter-spacing: 1.5px;
 }
 .brand-name b { color: var(--gold); }
 .brand-name small {
@@ -227,7 +228,7 @@ h1 em, h2 em { font-weight: 600; color: #d2ad6c; }
     inset 0 0 65px #c8a66a13;
 }
 .art-caption {
-  font: 700 108px var(--font-serif);
+  font: 700 84px var(--font-serif);
   color: #e0c184;
   text-shadow: 0 8px 24px #0008;
   z-index: 2;
@@ -235,9 +236,9 @@ h1 em, h2 em { font-weight: 600; color: #d2ad6c; }
 }
 .art-caption small {
   display: block;
-  font: 600 18px var(--font-sans);
-  letter-spacing: 15px;
-  margin-left: 12px;
+  font: 600 11px var(--font-sans);
+  letter-spacing: 3.5px;
+  margin-top: 6px;
 }
 .seed {
   position: absolute;
@@ -412,7 +413,7 @@ h1 em, h2 em { font-weight: 600; color: #d2ad6c; }
   overflow: hidden;
 }
 .process-section:after {
-  content: "SP";
+  content: "SSM";
   position: absolute;
   right: 7vw;
   bottom: -100px;
@@ -793,7 +794,8 @@ footer span { font-size: 10px; color: #9aa69d; }
   .hero { min-height: 0; padding: 75px 7vw 60px; grid-template-columns: 1fr; gap: 10px; }
   .hero-art { height: 320px; }
   .art-ring { width: 265px; height: 265px; }
-  .art-caption { font-size: 82px; }
+  .art-caption { font-size: 64px; }
+  .art-caption small { font-size: 9.5px; letter-spacing: 2.5px; }
   .hero-note { margin-top: 40px; font-size: 8px; }
   .trust-strip { padding: 20px 7vw; gap: 10px; }
   .trust-strip div { gap: 8px; }
@@ -816,13 +818,14 @@ footer span { font-size: 10px; color: #9aa69d; }
 }
 
 @media (max-width: 430px) {
-  .brand-name { font-size: 16px; }
-  .brand-name small { font-size: 7px; }
+  .brand-name { font-size: 13px; letter-spacing: 1px; }
+  .brand-name small { font-size: 6.5px; }
   h1 { font-size: 46px; }
   .hero-actions { align-items: flex-start; flex-direction: column; gap: 18px; }
   .hero-art { height: 285px; }
   .art-ring { width: 230px; height: 230px; }
-  .art-caption { font-size: 72px; }
+  .art-caption { font-size: 56px; }
+  .art-caption small { font-size: 8.5px; letter-spacing: 2px; }
   .trust-strip { grid-template-columns: 1fr; padding: 22px 7vw; }
   .trust-strip div {
     border-right: 0;

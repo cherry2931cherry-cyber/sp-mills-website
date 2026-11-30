@@ -1,6 +1,6 @@
-# SP MILLS Website (Next.js)
+# Sri Satyanarayana Mill Website (Next.js)
 
-Dynamic Next.js website for **SP MILLS** (Punganur, Andhra Pradesh, India) — tamarind seed processing and bulk supply, backed by Firebase Authentication and Cloud Firestore.
+Dynamic Next.js website for **Sri Satyanarayana Mill** (Punganur, Andhra Pradesh, India) — tamarind seed processing and bulk supply, backed by Firebase Authentication and Cloud Firestore.
 
 ## Routes & Features
 

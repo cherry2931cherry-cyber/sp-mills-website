@@ -23,8 +23,9 @@ export default async function HomePage({ searchParams }) {
               From carefully sourced seeds to <em>quality supply.</em>
             </h1>
             <p className="hero-copy">
-              SP MILLS purchases raw tamarind seeds, roasts them in its factory
-              and supplies raw and white roasted seeds to business customers.
+              Sri Satyanarayana Mill purchases raw tamarind seeds, roasts them
+              in its factory and supplies raw and white roasted seeds to
+              business customers.
             </p>
             <div className="hero-actions">
               <a className="button button-gold" href="#products">
@@ -43,9 +44,9 @@ export default async function HomePage({ searchParams }) {
           <div className="hero-art" aria-label="Decorative product showcase">
             <div className="art-ring"></div>
             <div className="art-caption">
-              SP
+              SSM
               <br />
-              <small>MILLS</small>
+              <small>SRI SATYANARAYANA MILL</small>
             </div>
             <div className="seed seed-dark"></div>
             <div className="seed seed-light"></div>
@@ -74,7 +75,7 @@ export default async function HomePage({ searchParams }) {
         </section>
 
         <section className="section intro" id="about">
-          <div className="section-kicker">ABOUT SP MILLS</div>
+          <div className="section-kicker">ABOUT SRI SATYANARAYANA MILL</div>
           <div className="intro-grid">
             <h2>
               A focused business.
@@ -82,10 +83,10 @@ export default async function HomePage({ searchParams }) {
               <em>A dependable supply partner.</em>
             </h2>
             <p>
-              Based in Punganur, Andhra Pradesh, SP MILLS works with tamarind
-              seeds from procurement through processing and sale. We offer raw
-              tamarind seeds as well as white roasted tamarind seeds, with
-              enquiries welcome for large-volume requirements.
+              Based in Punganur, Andhra Pradesh, Sri Satyanarayana Mill works
+              with tamarind seeds from procurement through processing and sale.
+              We offer raw tamarind seeds as well as white roasted tamarind
+              seeds, with enquiries welcome for large-volume requirements.
             </p>
           </div>
         </section>
@@ -175,7 +176,7 @@ export default async function HomePage({ searchParams }) {
 
         <section className="section contact" id="contact">
           <div className="contact-copy">
-            <div className="section-kicker">CONTACT SP MILLS</div>
+            <div className="section-kicker">CONTACT SRI SATYANARAYANA MILL</div>
             <h2>
               Let&apos;s discuss
               <br />

@@ -12,10 +12,10 @@ export async function generateMetadata({ params }) {
   const { slug } = await params;
   const product = getProductBySlug(slug);
   if (!product) {
-    return { title: "Product Not Found | SP MILLS" };
+    return { title: "Product Not Found | Sri Satyanarayana Mill" };
   }
   return {
-    title: `${product.name} | SP MILLS`,
+    title: `${product.name} | Sri Satyanarayana Mill`,
     description: product.shortDescription
   };
 }

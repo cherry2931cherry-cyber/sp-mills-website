@@ -2,9 +2,9 @@ import "./globals.css";
 import { AuthProvider } from "@/components/AuthProvider";
 
 export const metadata = {
-  title: "SP MILLS | Tamarind Seed Processing & Supply",
+  title: "Sri Satyanarayana Mill | Tamarind Seed Processing & Supply",
   description:
-    "SP MILLS, Punganur, Andhra Pradesh — raw and white roasted tamarind seeds for bulk supply."
+    "Sri Satyanarayana Mill, Punganur, Andhra Pradesh — raw and white roasted tamarind seeds for bulk supply."
 };
 
 export default function RootLayout({ children }) {

@@ -97,7 +97,7 @@ export default function AccountPage() {
         </h1>
         <p>
           Review your account details and track bulk tamarind seed enquiries
-          submitted to SP MILLS.
+          submitted to Sri Satyanarayana Mill.
         </p>
       </section>
 

@@ -22,7 +22,7 @@ export function EnquiryForm({ initialProduct = "Raw tamarind seeds" }) {
   const [quantity, setQuantity] = useState("");
   const [submitting, setSubmitting] = useState(false);
   const [note, setNote] = useState({
-    text: "Your enquiry is sent directly to the SP MILLS team.",
+    text: "Your enquiry is sent directly to the Sri Satyanarayana Mill team.",
     type: "default"
   });
 
@@ -87,7 +87,7 @@ export function EnquiryForm({ initialProduct = "Raw tamarind seeds" }) {
       }
 
       setNote({
-        text: `Thank you, ${trimmedName}. Your enquiry has been received — the SP MILLS team will contact you soon.`,
+        text: `Thank you, ${trimmedName}. Your enquiry has been received — the Sri Satyanarayana Mill team will contact you soon.`,
         type: "success"
       });
     } catch (err) {

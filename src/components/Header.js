@@ -23,10 +23,10 @@ export function Header() {
 
   return (
     <header className="site-header">
-      <Link className="brand" href="/#home" aria-label="SP MILLS home" onClick={closeMenu}>
-        <span className="brand-mark">SP</span>
+      <Link className="brand" href="/#home" aria-label="Sri Satyanarayana Mill home" onClick={closeMenu}>
+        <span className="brand-mark">SSM</span>
         <span className="brand-name">
-          SP <b>MILLS</b>
+          SRI SATYANARAYANA <b>MILL</b>
           <small>TAMARIND SEED PROCESSING &amp; SUPPLY</small>
         </span>
       </Link>

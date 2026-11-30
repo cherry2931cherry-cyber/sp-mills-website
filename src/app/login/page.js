@@ -112,10 +112,10 @@ export default function LoginPage() {
   return (
     <div className="auth-body">
       <div className="auth-shell">
-        <Link className="brand brand-light auth-brand" href="/" aria-label="SP MILLS home">
-          <span className="brand-mark">SP</span>
+        <Link className="brand brand-light auth-brand" href="/" aria-label="Sri Satyanarayana Mill home">
+          <span className="brand-mark">SSM</span>
           <span className="brand-name">
-            SP <b>MILLS</b>
+            SRI SATYANARAYANA <b>MILL</b>
             <small>TAMARIND SEED PROCESSING &amp; SUPPLY</small>
           </span>
         </Link>
@@ -123,7 +123,7 @@ export default function LoginPage() {
         <div className="auth-card">
           <div className="section-kicker auth-kicker">CUSTOMER ACCOUNT</div>
           <h1 className="auth-title">
-            Welcome to <em>SP MILLS</em>
+            Welcome to <em>Sri Satyanarayana Mill</em>
           </h1>
           <p className="auth-sub">
             Sign in to manage your enquiries, or create an account to get started.

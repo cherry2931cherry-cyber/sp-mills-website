@@ -36,7 +36,7 @@ export default async function HomePage({ searchParams }) {
             </div>
             <div className="hero-note">
               <span className="gold-line"></span>
-              RAW SEEDS&nbsp;&nbsp; · &nbsp;&nbsp;WHITE ROASTED SEEDS&nbsp;&nbsp; · &nbsp;&nbsp;BULK SUPPLY
+              RAW SEEDS&nbsp;&nbsp; · &nbsp;&nbsp;WHITE ROASTED SEEDS (WHITE PAPPU)&nbsp;&nbsp; · &nbsp;&nbsp;BULK SUPPLY
             </div>
           </div>
 
@@ -85,7 +85,8 @@ export default async function HomePage({ searchParams }) {
               Based in Punganur, Andhra Pradesh, Sri Satyanarayana Mill works
               with tamarind seeds from procurement through processing and sale.
               We offer raw tamarind seeds as well as white roasted tamarind
-              seeds, with enquiries welcome for large-volume requirements.
+              seeds (White Pappu), with enquiries welcome for large-volume
+              requirements.
             </p>
           </div>
 

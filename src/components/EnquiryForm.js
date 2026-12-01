@@ -7,7 +7,7 @@ import { useAuth } from "./AuthProvider";
 
 const PRODUCT_OPTIONS = [
   "Raw tamarind seeds",
-  "White roasted tamarind seeds",
+  "White roasted tamarind seeds (White Pappu)",
   "Both products"
 ];
 

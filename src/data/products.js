@@ -23,8 +23,8 @@ export const products = [
     slug: "white-roasted-tamarind-seeds",
     tag: "PRODUCT 02",
     type: "MACHINE ROASTED",
-    name: "White Roasted Tamarind Seeds",
-    enquiryOption: "White roasted tamarind seeds",
+    name: "White Roasted Tamarind Seeds (White Pappu)",
+    enquiryOption: "White roasted tamarind seeds (White Pappu)",
     cardTheme: "roasted",
     image: "/images/roasted-seeds.jpeg",
     shortDescription:

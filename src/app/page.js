@@ -2,7 +2,7 @@ import Link from "next/link";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { EnquiryForm } from "@/components/EnquiryForm";
-import { products, processSteps } from "@/data/products";
+import { factoryPhotos, products, processSteps } from "@/data/products";
 import { getWhatsAppHref, siteConfig } from "@/lib/config";
 
 export default async function HomePage({ searchParams }) {
@@ -170,6 +170,24 @@ export default async function HomePage({ searchParams }) {
                   <p>{step.description}</p>
                 </div>
               ))}
+            </div>
+
+            <div className="factory-block" id="factory">
+              <div className="section-kicker">OUR FACTORY</div>
+              <h3>Inside our Punganur processing unit.</h3>
+              <div className="factory-grid">
+                {factoryPhotos.map((photo) => (
+                  <figure key={photo.src} className="factory-card">
+                    <div className="factory-visual">
+                      <img src={photo.src} alt={photo.title} />
+                    </div>
+                    <figcaption className="factory-caption">
+                      <strong>{photo.title}</strong>
+                      <p>{photo.caption}</p>
+                    </figcaption>
+                  </figure>
+                ))}
+              </div>
             </div>
           </div>
         </section>

@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { products, processSteps } from "@/data/products";
+import { factoryPhotos, products, processSteps } from "@/data/products";
 import { siteConfig } from "@/lib/config";
 
 export async function GET() {
@@ -9,6 +9,7 @@ export async function GET() {
     partners: siteConfig.partners,
     contactNumbers: siteConfig.contactNumbers,
     products,
-    processSteps
+    processSteps,
+    factoryPhotos
   });
 }

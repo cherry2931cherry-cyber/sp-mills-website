@@ -59,6 +59,24 @@ export const processSteps = [
   }
 ];
 
+export const factoryPhotos = [
+  {
+    src: "/images/factory-unit.jpg",
+    title: "Processing Unit & Courtyard",
+    caption: "Sri Satyanarayana Mill facility in Punganur, Andhra Pradesh."
+  },
+  {
+    src: "/images/machine.jpeg",
+    title: "Roasting Machinery",
+    caption: "In-factory roasting unit preparing white roasted tamarind seeds."
+  },
+  {
+    src: "/images/factory-yard.jpg",
+    title: "Mill Premises & Yard",
+    caption: "Procurement, handling, and bulk dispatch operations."
+  }
+];
+
 export function getProductBySlug(slug) {
   return products.find((product) => product.slug === slug) || null;
 }

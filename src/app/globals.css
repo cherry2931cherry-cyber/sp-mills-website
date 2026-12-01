@@ -481,8 +481,8 @@ h1 em, h2 em { font-weight: 600; color: #d2ad6c; }
 }
 .factory-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
 }
 .factory-card {
   margin: 0;
@@ -496,7 +496,7 @@ h1 em, h2 em { font-weight: 600; color: #d2ad6c; }
   border-color: #c9a56899;
 }
 .factory-visual {
-  height: 240px;
+  height: 270px;
   overflow: hidden;
   background: #07150f;
 }

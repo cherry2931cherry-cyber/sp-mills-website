@@ -68,7 +68,12 @@ export const factoryPhotos = [
   {
     src: "/images/machine.jpeg",
     title: "Roasting Machinery",
-    caption: "In-factory roasting unit preparing white roasted tamarind seeds."
+    caption: "In-factory roasting unit preparing white roasted tamarind seeds (White Pappu)."
+  },
+  {
+    src: "/images/white-pappu-finishing.jpg",
+    title: "White Pappu Finishing Process",
+    caption: "Finished white roasted tamarind seeds (White Pappu) collected in the factory storage bay for bulk packing."
   },
   {
     src: "/images/factory-yard.jpg",

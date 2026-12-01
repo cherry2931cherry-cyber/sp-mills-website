@@ -6,6 +6,8 @@ export async function GET() {
   return NextResponse.json({
     company: siteConfig.companyName,
     location: siteConfig.location,
+    partners: siteConfig.partners,
+    contactNumbers: siteConfig.contactNumbers,
     products,
     processSteps
   });

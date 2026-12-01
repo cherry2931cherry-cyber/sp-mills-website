@@ -9,7 +9,6 @@ export default async function HomePage({ searchParams }) {
   const params = await searchParams;
   const initialProduct =
     typeof params?.product === "string" ? params.product : "Raw tamarind seeds";
-  const whatsappHref = getWhatsAppHref();
 
   return (
     <>
@@ -88,6 +87,18 @@ export default async function HomePage({ searchParams }) {
               We offer raw tamarind seeds as well as white roasted tamarind
               seeds, with enquiries welcome for large-volume requirements.
             </p>
+          </div>
+
+          <div className="partners-block">
+            <div className="section-kicker">PARTNERS</div>
+            <div className="partners-grid">
+              {siteConfig.partners.map((partner) => (
+                <div key={partner.name} className="partner-card">
+                  <span>{partner.role}</span>
+                  <strong>{partner.name}</strong>
+                </div>
+              ))}
+            </div>
           </div>
         </section>
 
@@ -190,20 +201,37 @@ export default async function HomePage({ searchParams }) {
               <span>LOCATION</span>
               <strong>{siteConfig.location}</strong>
             </div>
-            {siteConfig.whatsappNumber && whatsappHref && (
+            <div className="location-line">
+              <span>PARTNERS</span>
+              <strong>
+                {siteConfig.partners.map((partner) => partner.name).join(" · ")}
+              </strong>
+            </div>
+            {siteConfig.contactNumbers.length > 0 && (
               <div className="location-line">
-                <span>WHATSAPP</span>
-                <strong>
-                  +{siteConfig.whatsappNumber}
-                  <a
-                    className="text-link"
-                    href={whatsappHref}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    Chat on WhatsApp ↗
-                  </a>
-                </strong>
+                <span>PHONE &amp; WHATSAPP</span>
+                <div className="contact-numbers">
+                  {siteConfig.contactNumbers.map((contact) => {
+                    const waHref = getWhatsAppHref(undefined, contact.digits);
+                    return (
+                      <div key={contact.digits} className="contact-number-row">
+                        <strong>
+                          <a href={`tel:+${contact.digits}`}>{contact.display}</a>
+                        </strong>
+                        {waHref && (
+                          <a
+                            className="text-link"
+                            href={waHref}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                          >
+                            Chat on WhatsApp ↗
+                          </a>
+                        )}
+                      </div>
+                    );
+                  })}
+                </div>
               </div>
             )}
           </div>
